@@ -1,0 +1,366 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+  top: 0;
+  position: fixed;
+  z-index: 1;
+  width: 100%;
+  background-color: #ee8523;
+}
+
+header:hover {
+  cursor: pointer;
+}
+
+header section {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  padding: 8px;
+}
+
+header section div {
+  align-items: center;
+  display: flex;
+  justify-content: space-around;
+  width: 20%;
+}
+
+header a {
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+    padding-left: 20px;
+    align-items: center;
+}
+
+header section p {
+  font-size: 25px;
+  padding-left: 20px;
+}
+
+body {
+    width: 100%;
+    display: block;
+}
+
+.addUser {
+    margin-top: 10%;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 50%;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.divider {
+    border: none;
+    border-top: 2px solid #ee8523;
+    margin-bottom: 20px;
+}
+
+.userList {
+    text-align: center;
+}
+
+.userList-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #17242A;
+    margin-bottom: 20px;
+}
+
+.addUser-btn {
+    display: inline-block;
+    background-color: #ee8523;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    margin-bottom: 20px;
+}
+
+.addUser-btn:hover {
+    background-color: #ee8523;
+    transform: translateY(-2px);
+}
+
+.addUser-text {
+    display: inline-block;
+    font-size: 18px;
+}
+
+.userList-items {
+    list-style-type: decimal;
+    margin: 0 auto;
+    padding: 0;
+    max-width: 400px;
+    text-align: left;
+}
+
+.userList-items li {
+    font-size: 18px;
+    color: #17242A;
+    background: #f0f4f8;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+}
+
+.userList-items li:hover {
+    background: #e1ecf4;
+}
+
+#newUser {
+    background-color: #ee8523;
+    width: 47%;
+    height: auto;
+    border-radius: 16px;
+    position: fixed;
+    top: 15%;
+    left: 26.5%;
+    display: none;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    animation: slideDown 0.5s ease;
+}
+
+#newUser section {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 18px;
+    color: white;
+}
+
+
+#newUser svg {
+    margin-bottom: 10px;
+}
+
+
+#newUser h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    font-size: 16px;
+    color: white;
+    margin-bottom: 5px;
+}
+
+#newUser input {
+    height: 40px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    padding: 0 12px;
+    font-size: 16px;
+    outline: none;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+
+.add-btn {
+    display: inline-block;
+    background-color: white;
+    color: #ee8523;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.add-btn:hover {
+    background-color: #f3b260;
+    color: white;
+    transform: translateY(-2px);
+}
+
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+main {
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    align-items: center;
+    margin-top: 10%;
+    font-size: 18px;
+}
+
+button {
+    border: 1px solid #cccc;
+    height: 1%;
+}
+
+input {
+    border: 1px solid #000;
+}
+
+
+.sections {
+    margin-bottom: 2.2%;
+}
+
+#inp {
+    width: 70%;
+    padding: 9px 17px;
+}
+
+#add, .delete {
+    padding: 8px 12px;
+    border-radius: 2%;
+}
+
+#add {
+    background-color: #ee8523;
+}
+
+#add:hover, #delete:hover {
+    cursor: pointer;
+}
+
+.hr {
+    margin-top: 1%;
+    margin-bottom: 2%;
+    width: 74.9%;
+    margin-left: 12.6%;
+}
+
+.mail {
+    display: none;
+}
+
+span {
+    padding-right: 0.01%;
+}
+
+.sect {
+    padding: 8px 16px;
+    border: none;
+    border-bottom: 2.5%;
+    color: #000;
+    width: 86.1%;
+    display: block;
+    align-items: center;
+}
+
+
+.sect:hover {
+    cursor: pointer;
+}
+
+.checkbox {
+    display: none;
+}
+
+.list:hover {
+    cursor: pointer;
+}
+
+.added:hover {
+    cursor: pointer;
+}
+
+.list:hover .dropdowns {
+    display: block;
+    margin-top: 1.8%;
+}
+
+.dropdowns {
+    background-color: #fff;
+    width: 53.8%;
+    margin-top: 1%;
+    display: none;
+    position: absolute;
+    margin-left: 10.1%;
+    
+}
+
+.list {
+    background-color: #ee8523;
+    padding: 8px 16px;
+    border: none;
+    border-bottom: 2%;
+    width: 87.4%;
+    align-items: center;  
+    display: flex;
+    flex-direction: column;
+}
+
+.check:hover {
+    cursor: pointer;
+    margin-bottom: 2%;
+}
+
+
+button:hover {
+    cursor: pointer;
+}
+
+
+
+div:hover {
+    cursor: pointer;
+}
+
+.sections {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+
+
+.dropdowns {
+    margin-top: 10px;
+}
+
+.added_div {
+    margin-top: 10px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.edit {
+    margin-left: 1%;
+    padding: 3px 5px;
+    border-radius: 2%;
+    background-color: #ee8523;
+}

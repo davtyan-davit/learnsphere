@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+header {
+  top: 0;
+  position: fixed;
+  z-index: 1;
+  width: 100%;
+  background-color: #ee8523;
+}
+
+header:hover {
+  cursor: pointer;
+}
+
+header section {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  padding: 8px;
+}
+
+header section div {
+  align-items: center;
+  display: flex;
+  justify-content: space-around;
+  width: 20%;
+}
+
+header a {
+  text-decoration: none;
+  font-size: 20px;
+  color: black;
+}
+
+header a:hover {
+  text-decoration: underline;
+}
+
+header section p {
+  font-size: 25px;
+  padding-left: 20px;
+}
+
+.login {
+  margin-left: 43%;
+  margin-top: 5%;
+  color: #17242A;
+}
+
+.login_user {
+  margin-bottom: 2%;
+  display: flex;
+  align-items: center;
+}
+
+button {
+  padding: 8px;
+  margin-top: 7%;
+  margin-left: 5%;
+  margin-bottom: 10%;
+  background-color: #ee8523;
+  border: none;
+  border-radius: 2%;
+}
+
+svg {
+  color: #ee8523;
+}
+
+.login hr {
+  margin-left: -13%;
+  width: 53%;
+  margin-bottom: 2%;
+  border-color: #ee8523;
+}
+
+input:hover, button:hover, select:hover {
+  cursor: pointer;
+}
+
+#about {
+  width: 98%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 3%;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 5px 15px #ee8523;
+  border-radius: 8px;
+  text-align: justify;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.about-header h1 {
+  font-size: 36px;
+  color: #17242A;
+}
+
+.about-header p {
+  font-size: 18px;
+  color: #ee8523;
+  margin-top: 10px;
+}
+
+.about-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.text-content {
+  flex: 1;
+  line-height: 1.6;
+}
+
+.text-content h2 {
+  font-size: 28px;
+  color: #17242A;
+  margin-top: 20px;
+}
+
+.text-content p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.image-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+  

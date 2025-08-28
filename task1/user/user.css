@@ -1,0 +1,335 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+}
+
+header {
+  top: 0;
+  position: fixed;
+  z-index: 1;
+  width: 100%;
+  background-color: #ee8523;
+}
+
+header:hover {
+  cursor: pointer;
+}
+
+header section {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  padding: 8px;
+}
+
+header section div {
+  align-items: center;
+  display: flex;
+  justify-content: space-around;
+  width: 20%;
+}
+
+header a {
+  text-decoration: none;
+  color: black;
+  font-size: 25px;
+  padding-left: 20px;
+  align-items: center;
+}
+
+header section p {
+    font-size: 25px;
+    padding-left: 20px;
+}
+
+.sect {
+    display: block;
+}
+
+button {
+    display: none;
+}
+
+#buy {
+    display: block;
+    padding: 10px;
+    margin-left: 4%;
+}
+
+.mailing {
+    width: 100%;
+    display: flex;
+    margin-top: 10%;
+}
+
+#mail {
+    padding: 8px;
+    width: 40%;
+}
+
+.checkbox {
+    display: block;
+    width: 2.5%;
+}
+
+.checkbox:hover {
+    cursor: pointer;
+}
+
+span {
+    padding-right: 1%;
+}
+
+main {
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    align-items: center;
+    margin-top: 10%;
+    font-size: 18px;
+}
+
+
+input {
+    border: 1px solid #000;
+}
+
+main section {
+    display: flex;
+    justify-content: center;
+}
+
+.sections {
+    margin-bottom: 2%;
+}
+
+#inp, #add {
+    display: none;
+}
+
+.delete_list {
+    display: none;
+}
+
+.added_cont {
+    margin-bottom: 6%;
+}
+
+.added_sect {
+    margin-bottom: 1%;
+    margin-left: 1%;
+}
+
+.delete {
+    display: none;
+}
+
+#add:hover, #delete:hover {
+    cursor: pointer;
+}
+
+.hr {
+    margin-top: 1%;
+    margin-bottom: 2%;
+    width: 74.9%;
+    margin-left: 12.6%;
+}
+
+.sect {
+    padding: 8px 16px;
+    border: none;
+    border-bottom: 2%;
+    background-color: #ffff;
+    width: 86%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sect:hover {
+    cursor: pointer;
+}
+
+.list:hover {
+    cursor: pointer;
+    margin-bottom: 15%;
+}
+
+.added:hover {
+    cursor: pointer;
+}
+
+.list:hover .dropdowns {
+    display: block;
+}
+
+.dropdowns {
+    background-color: #fff;
+    width: 50.8%;
+    margin-top: 0.5%;
+    display: none;
+    position: absolute;
+    margin-left: -1.01%;
+}
+
+.list {
+    padding: 8px 16px;
+    border: none;
+    border-bottom: 2%;
+    background-color: #ee8523;
+    width: 87.4%;
+    align-items: center;  
+}
+
+.list button {
+    display: none;
+}
+
+.check:hover {
+    cursor: pointer;
+}
+
+.added {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ee8523;
+    padding: 8px 16px;
+    font-size: 18px;
+    width: 100%;
+    margin-left: 1.3%;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+.added_sect {
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.added_div {
+    padding-top: 10px;
+    padding-bottom: 3px;
+}
+
+
+.added_list:hover .added_dropdown {
+    display: block;
+}
+
+.added_dropdown {
+    margin-left: 0%;
+    margin-top: 0%;
+    justify-content: space-between;
+}
+
+div:hover {
+    cursor: pointer;
+}
+
+
+.added-list {
+    margin-left: 0.3%;
+}
+
+.money {
+    display: block;
+}
+
+.money, .mailing {
+    width: 80%;
+    margin: 2% auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.money > div, .discount {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0;
+}
+
+.money p, .mailing input, button {
+    font-size: 17px;
+    margin: 0;
+}
+
+.money span {
+    font-weight: bold;
+    font-size: 18px;
+    color: #ee8523;
+}
+
+.discount span {
+    margin-left: 5px;
+}
+
+.mailing input {
+    width: calc(100% - 120px);
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ee8523;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+#buy {
+    background: #ee8523;
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#buy:hover {
+    background: #d4701f;
+}
+
+button svg {
+    margin-right: 8px;
+}
+
+button {
+    background: #ee8523;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #d4701f;
+}
+
+.back-button {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.back-button button {
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+}
